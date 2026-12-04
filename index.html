@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Squad News | Huokaing Thara Football Club</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Header Navigation -->
+    <header>
+        <div class="container nav-container">
+            <div class="logo">
+                <h1><i class="fa-solid fa-shield-halved"></i> Huokaing Thara FC</h1>
+            </div>
+            <nav>
+                <ul class="nav-links">
+                    <li>
+                        <a href="index.html" class="en-text">Home</a>
+                        <a href="index.html" class="kh-text" style="display:none;">ទំព័រដើម</a>
+                    </li>
+                    <li>
+                        <a href="news.html" class="en-text">News</a>
+                        <a href="news.html" class="kh-text" style="display:none;">ព័ត៌មាន</a>
+                    </li>
+                    <li>
+                        <a href="news-squad.html" class="active en-text">Squad News</a>
+                        <a href="news-squad.html" class="active kh-text" style="display:none;">ព័ត៌មានកីឡាករ</a>
+                    </li>
+                    <li>
+                        <a href="news-about.html" class="en-text">About News</a>
+                        <a href="news-about.html" class="kh-text" style="display:none;">អំពីព័ត៌មាន</a>
+                    </li>
+                    <li>
+                        <a href="contact.html" class="en-text">Contact</a>
+                        <a href="contact.html" class="kh-text" style="display:none;">ទំនាក់ទំនង</a>
+                    </li>
+                </ul>
+            </nav>
+            <div class="lang-switch">
+                <button id="lang-btn" onclick="toggleLanguage()">🇰🇭 ខ្មែរ</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Page Banner -->
+    <section class="page-banner">
+        <div class="container">
+            <span class="badge en-text">22-Player Squad Bulletins & Trial Updates</span>
+            <span class="badge kh-text" style="display:none;">ព័ត៌មានក្រុមកីឡាករ ២២ រូប និងការសាកល្បង</span>
+
+            <h2 class="en-text">SQUAD NEWS & TRIAL UPDATES</h2>
+            <h2 class="kh-text" style="display:none;">ព័ត៌មានក្រុមកីឡាករ និងការសាកល្បង</h2>
+
+            <p class="motto-text en-text">"Sport lives in peace, and sport is for health."</p>
+            <p class="motto-text kh-text" style="display:none;">«កីឡារស់នៅក្នុងសន្តិភាព ហើយកីឡានាំមកនូវសុខភាព»</p>
+        </div>
+    </section>
+
+    <!-- Squad News Filter & Feed -->
+    <section class="container section">
+        <div class="feed-header">
+            <h3 class="section-heading en-text">Latest Squad Dispatches</h3>
+            <h3 class="section-heading kh-text" style="display:none;">សេចក្តីជូនដំណឹងថ្មីៗរបស់ក្រុមកីឡាករ</h3>
+
+            <div class="filter-bar" role="group" aria-label="Filter squad news">
+                <button class="filter-btn active" onclick="filterNews('all', this)">
+                    <span class="en-text">All</span>
+                    <span class="kh-text" style="display:none;">ទាំងអស់</span>
+                </button>
+                <button class="filter-btn" onclick="filterNews('trials', this)">
+                    <span class="en-text">22-Player Trials</span>
+                    <span class="kh-text" style="display:none;">ការសាកល្បង ២២ រូប</span>
+                </button>
+                <button class="filter-btn" onclick="filterNews('coaching', this)">
+                    <span class="en-text">Coaching</span>
+                    <span class="kh-text" style="display:none;">គ្រូបង្វឹក</span>
+                </button>
+                <button class="filter-btn" onclick="filterNews('stadium', this)">
+                    <span class="en-text">ពហុកីឡាដ្ឋានអូឡាំពិក</span>
+                    <span class="kh-text" style="display:none;">ពហុកីឡាដ្ឋានអូឡាំពិក</span>
+                </button>
+            </div>
+        </div>
+
+        <div class="news-grid" id="news-grid">
+            <!-- Dispatch 1: Trials -->
+            <article class="news-card featured-news" data-category="trials">
+                <div class="card-meta">
+                    <span class="cat-badge trials en-text">22-Player Trials</span>
+                    <span class="cat-badge trials kh-text" style="display:none;">ការសាកល្បង ២២ រូប</span>
+                    <span class="tag-label en-text">Open Squad</span>
+                    <span class="tag-label kh-text" style="display:none;">បើកទទួលក្រុម</span>
+                </div>
+                <h4 class="en-text">22-Player Squad Recruitment Open for Male & Female Players</h4>
+                <h4 class="kh-text" style="display:none;">បើកទទួលជ្រើសរើសក្រុមកីឡាករ ២២ រូប សម្រាប់កីឡាករ និងកីឡាការិនី</h4>
+                <p class="en-text">Huokaing Thara Football Club welcomes male and female trialists across Goalkeeper, Defender, Midfielder, and Forward roles to build a disciplined 22-player squad.</p>
+                <p class="kh-text" style="display:none;">ក្លឹបបាល់ទាត់ ហួកាំង ថារ៉ា ស្វាគមន៍កីឡាករ និងកីឡាការិនីដែលចង់សាកល្បងនៅគ្រប់តំណែង អ្នកចាំទី ខ្សែការពារ ខ្សែបម្រើ និងខ្សែប្រយុទ្ធ ដើម្បីកសាងក្រុមកីឡាករ ២២ រូបប្រកបដោយវិន័យ។</p>
+            </article>
+
+            <!-- Dispatch 2: Coaching -->
+            <article class="news-card" data-category="coaching">
+                <div class="card-meta">
+                    <span class="cat-badge coaching en-text">Coaching</span>
+                    <span class="cat-badge coaching kh-text" style="display:none;">គ្រូបង្វឹក</span>
+                    <span class="tag-label en-text">Squad Desk</span>
+                    <span class="tag-label kh-text" style="display:none;">ការិយាល័យក្រុម</span>
+                </div>
+                <h4 class="en-text">Coaching Update: គ្រូបង្វឹក ៖ លោក សេង ឆាត & Interim Leadership</h4>
+                <h4 class="kh-text" style="display:none;">ព័ត៌មានគ្រូបង្វឹក៖ គ្រូបង្វឹក ៖ លោក សេង ឆាត និងការដឹកនាំបណ្តោះអាសន្ន</h4>
+                <p class="en-text">គ្រូបង្វឹក ៖ លោក សេង ឆាត (Head Coach Mr. Seng Chhat) is currently recovering, while Interim Coach & Founder Mr. Huokaing Thara leads daily squad sessions and player trials.</p>
+                <p class="kh-text" style="display:none;">គ្រូបង្វឹក ៖ លោក សេង ឆាត កំពុងសម្រាកព្យាបាលសុខភាពបណ្តោះអាសន្ន ខណៈដែលគ្រូបង្វឹកបណ្តោះអាសន្ន និងស្ថាបនិក លោក ហួកាំង ថារ៉ា ដឹកនាំការហ្វឹកហាត់ក្រុមប្រចាំថ្ងៃ និងការសាកល្បងកីឡាករ។</p>
+            </article>
+
+            <!-- Dispatch 3: Stadium -->
+            <article class="news-card" data-category="stadium">
+                <div class="card-meta">
+                    <span class="cat-badge stadium en-text">ពហុកីឡាដ្ឋានអូឡាំពិក</span>
+                    <span class="cat-badge stadium kh-text" style="display:none;">ពហុកីឡាដ្ឋានអូឡាំពិក</span>
+                    <span class="tag-label en-text">Phnom Penh</span>
+                    <span class="tag-label kh-text" style="display:none;">រាជធានីភ្នំពេញ</span>
+                </div>
+                <h4 class="en-text">Training & Trials at ពហុកីឡាដ្ឋានអូឡាំពិក (Olympic Stadium)</h4>
+                <h4 class="kh-text" style="display:none;">ការហ្វឹកហាត់ និងសាកល្បងនៅ ពហុកីឡាដ្ឋានអូឡាំពិក</h4>
+                <p class="en-text">Squad fitness drills and trial sessions take place at ពហុកីឡាដ្ឋានអូឡាំពិក (Olympic Stadium in Phnom Penh, directly across from the old court building).</p>
+                <p class="kh-text" style="display:none;">ការហ្វឹកហាត់កាយសម្បទា និងវគ្គសាកល្បងកីឡាករធ្វើឡើងនៅ ពហុកីឡាដ្ឋានអូឡាំពិក រាជធានីភ្នំពេញ (ស្ថិតនៅទល់មុខតុលាការចាស់)។</p>
+            </article>
+        </div>
+
+        <!-- Direct Channel Callout -->
+        <div class="channel-banner">
+            <div>
+                <h4 class="en-text">Want Direct Trial & Squad Announcements?</h4>
+                <h4 class="kh-text" style="display:none;">ចង់ទទួលព័ត៌មានសាកល្បង និងក្រុមកីឡាករដោយផ្ទាល់?</h4>
+                <p class="en-text">Reach out or follow updates on Telegram and Facebook.</p>
+                <p class="kh-text" style="display:none;">ទាក់ទង ឬតាមដានព័ត៌មានថ្មីៗនៅលើ Telegram និង Facebook។</p>
+            </div>
+            <div class="banner-actions">
+                <a href="https://t.me/huokaingthara" target="_blank" class="btn btn-primary">
+                    <i class="fa-brands fa-telegram"></i> Telegram
+                </a>
+                <a href="https://www.facebook.com/profile.php?id=61595626480906" target="_blank" class="btn btn-secondary">
+                    <i class="fa-brands fa-facebook"></i> Facebook
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-content">
+            <div>
+                <h3>Huokaing Thara FC</h3>
+                <p class="en-text">Official Website: <a href="https://tharahuokaing.github.io/huokaingthara_football_club/" target="_blank">tharahuokaing.github.io/huokaingthara_football_club/</a></p>
+                <p class="kh-text" style="display:none;">គេហទំព័រផ្លូវការ៖ <a href="https://tharahuokaing.github.io/huokaingthara_football_club/" target="_blank">tharahuokaing.github.io/huokaingthara_football_club/</a></p>
+            </div>
+            <div>
+                <h3 class="en-text">Social Media</h3>
+                <h3 class="kh-text" style="display:none;">បណ្តាញសង្គម</h3>
+                <div class="social-icons">
+                    <a href="https://www.facebook.com/profile.php?id=61595626480906" target="_blank" aria-label="Facebook"><i class="fa-brands fa-facebook"></i></a>
+                    <a href="https://t.me/huokaingthara" target="_blank" aria-label="Telegram"><i class="fa-brands fa-telegram"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Huokaing Thara Football Club. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
